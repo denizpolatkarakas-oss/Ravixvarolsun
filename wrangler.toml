@@ -1,4 +1,4 @@
-name = "ravix-varolsun"
+name = "ravixvarolsun"
 main = "worker/index.ts"
 compatibility_date = "2026-01-01"
 
@@ -12,12 +12,13 @@ crons = ["* * * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "ravix_varolsun_db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "050a796a-173e-46bd-b4e2-86d0b5001a5a"
 migrations_dir = "migrations"
 
 # Hassas anahtarlar wrangler secret put ile eklenmelidir:
 # npx wrangler secret put DISCORD_CLIENT_ID
 # npx wrangler secret put DISCORD_CLIENT_SECRET
-# npx wrangler secret put DISCORD_BOT_TOKEN
 # npx wrangler secret put APP_URL
+# npx wrangler secret put WEBHOOK_ENCRYPTION_KEY
+# npx wrangler secret put DISCORD_BOT_TOKEN
 # npx wrangler secret put ADMIN_EMAIL

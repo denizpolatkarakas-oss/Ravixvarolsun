@@ -51,11 +51,8 @@
 
 ## Cloudflare Workers + D1 Üzerinde Yayınlama (Deploy)
 
-1. **Cloudflare D1 Veritabanı Oluşturma:**
-   ```bash
-   npx wrangler d1 create ravix_varolsun_db
-   ```
-   Komut çıktısındaki `database_id` değerini `wrangler.toml` dosyasındaki `REPLACE_WITH_YOUR_D1_DATABASE_ID` alanına yazın.
+1. **Cloudflare D1 Veritabanı Bağlantısı (`wrangler.toml`):**
+   `wrangler.toml` dosyası `ravixvarolsun` Worker adı, `DB` binding adı, `ravix_varolsun_db` veritabanı adı ve `050a796a-173e-46bd-b4e2-86d0b5001a5a` veritabanı kimliği ile yapılandırılmıştır.
 
 2. **Veritabanı Migrasyonlarını Uygulama:**
    ```bash
