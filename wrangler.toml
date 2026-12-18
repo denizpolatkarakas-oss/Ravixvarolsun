@@ -1,0 +1,23 @@
+name = "ravix-varolsun"
+main = "worker/index.ts"
+compatibility_date = "2026-01-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+
+[triggers]
+crons = ["* * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ravix_varolsun_db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+# Hassas anahtarlar wrangler secret put ile eklenmelidir:
+# npx wrangler secret put DISCORD_CLIENT_ID
+# npx wrangler secret put DISCORD_CLIENT_SECRET
+# npx wrangler secret put DISCORD_BOT_TOKEN
+# npx wrangler secret put APP_URL
+# npx wrangler secret put ADMIN_EMAIL
